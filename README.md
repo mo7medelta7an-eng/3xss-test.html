@@ -1,2 +1,8 @@
-# 3xss-test.html
-3333333
+<!DOCTYPE html>
+<html>
+<body>
+<script>
+alert("XSS PoC");
+</script>
+</body>
+</html>
